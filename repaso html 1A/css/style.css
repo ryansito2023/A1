@@ -1,0 +1,92 @@
+body{
+
+padding: 0;
+margin: 0;
+
+}
+nav{
+
+display: flex;/*ACTIVAMOS FLEXBOX*/
+justify-content: space-around;/*aLINEACION EN EL EJE PRICNIPAL*/
+align-items: center;/*ALINEACION DEL EJE SECUNDARIO*/
+}
+.logo{
+
+width: 120px;/*el ancho de laimagen*/
+
+}
+.navlink{
+
+text-decoration: none;/*quitar sunrayado*/
+color: black;/*color del texto*/
+font-size: 19px;/*tamaño dl texto*/
+transition: 0.3s;
+padding: 10px;/*espacio del elace*/
+border-radius: 12px;/*bordes redondeados*/
+
+}
+.navlink:hover{
+
+    background-color: yellow;/*color del fondo del enlace*/
+    transition: 0.3s;
+
+}
+.banner{
+
+min-height: 200px;/*altura minima*/
+text-align: center;/*alineacion del texto*/
+padding: 10px 30px; /*espacio horizontal*/
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+}
+.baige{
+
+background-color: beige;
+
+
+
+}
+.light{
+
+background-color: bisque;
+
+}
+.parrafo{
+
+font-size: 18px;
+
+}
+.info{
+display: flex;
+justify-content: space-evenly;/*horizontal*/
+align-items: center; /* vertical*/
+padding: 20PX;
+}
+.foto{
+width: 420px;
+border-radius: 10px;
+
+}
+.linkentrada{color: #ffffff;
+background-color: brown;
+border-radius: 10px;
+text-decoration: none;
+padding: 10px;
+
+}
+.linkentrada:hover{
+
+background-color: #ffffff;
+transition: 0.3s;
+
+}
+.abajo{
+
+    display: flex;
+    justify-content: space-around;
+    background-color: brown;
+    color: white;
+
+}
